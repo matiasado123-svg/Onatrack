@@ -1,0 +1,22 @@
+@import url('/css/base.css');
+@import url('/css/hero.css');
+@import url('/css/features.css');
+@import url('/css/data-showcase.css');
+@import url('/css/steps.css');
+@import url('/css/footer.css');
+@import url('/css/navbar.css');
+@import url('/css/responsive.css');
+@import url('/css/animations.css');
+@import url('/css/accessibility.css');
+@import url('/css/faq.css');
+@import url('/css/product-showcase.css');
+@import url('/css/app-showcase.css');
+@import url('/css/loading.css');
+@import url('/css/shop.css');
+@import url('/css/testimonials.css');
+
+/* Hide shopping cart and add to cart buttons */
+.nav-cart-button,
+.shop-button {
+    display: none !important;
+}
